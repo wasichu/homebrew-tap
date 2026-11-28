@@ -1,8 +1,8 @@
 class CiBookTracker < Formula
   desc "Local-first reading tracker for language learners"
   homepage "https://github.com/wasichu/ci-book-tracker"
-  url "https://github.com/wasichu/ci-book-tracker/releases/download/v0.2.0/ci-book-tracker-0.2.0-linux-x86_64.tar.gz"
-  sha256 "4d31314fc3582f1e6af97d48fea96ebdf0f3a82764ea4a0e2cc47584e2ced8bb"
+  url "https://github.com/wasichu/ci-book-tracker/releases/download/v0.3.0/ci-book-tracker-0.3.0-linux-x86_64.tar.gz"
+  sha256 "1e5424cb7a527704e258c806fc3962a93687da2aa456f9fbd0c05870509f08b4"
   license "MIT"
 
   on_macos do
@@ -11,12 +11,12 @@ class CiBookTracker < Formula
     depends_on "openssl@3"
 
     on_arm do
-      url "https://github.com/wasichu/ci-book-tracker/releases/download/v0.2.0/ci-book-tracker-0.2.0-macos-arm64.tar.gz"
-      sha256 "e00cb91d8399c884ebcc884cbd066f087af5beb7e09cf34c9fe8aa87ba340f8d"
+      url "https://github.com/wasichu/ci-book-tracker/releases/download/v0.3.0/ci-book-tracker-0.3.0-macos-arm64.tar.gz"
+      sha256 "3e5f3cc074a36d8ecdf0514ad1b934fed8d93045ba36cc45611150a28e0de815"
     end
     on_intel do
-      url "https://github.com/wasichu/ci-book-tracker/releases/download/v0.2.0/ci-book-tracker-0.2.0-macos-x86_64.tar.gz"
-      sha256 "7fac87b71af3c5c86b000794a3310ae53e8a0276b5c16a7e160d9bc09610db6f"
+      url "https://github.com/wasichu/ci-book-tracker/releases/download/v0.3.0/ci-book-tracker-0.3.0-macos-x86_64.tar.gz"
+      sha256 "5cd4b0927d5618a6dd86f71bf1ad64d126422aa0ec33b378d736b76827ff3d7c"
     end
   end
 
